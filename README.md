@@ -42,7 +42,7 @@ Enterprise-Financial-Analytics/
 │
 ├── SQL/
 │   ├── financial_analytics.sql
-│   └── eda.sql
+│   └── exploratatory_data_analysis.sql
 │
 ├── PowerBI/
 │   └── Enterprise Financial Analytics Dashboard.pbix
@@ -53,22 +53,13 @@ Enterprise-Financial-Analytics/
 │   ├── Executive_KPIs_SQL.png
 │   ├── Regional_Analysis_SQL.png
 │   ├── Time_Series_SQL.png
-│   └── Window_Functions_SQL.png
+│   └── pareto_analysis_SQL.png
 │
 └── README.md
 ```
 
 ---
 
-# 📊 Dashboard Preview
-
-
-
-```md
-![Dashboard](Screenshots/Dashboard.png)
-```
-
----
 
 # ⭐ Features
 
@@ -110,32 +101,6 @@ Enterprise-Financial-Analytics/
 - Profit Margin
 - Average Order Value
 - Average Discount
-
----
-
-# 📷 Screenshots
-
-## Data Model
-
-```md
-![Model](Screenshots/02_data_model.png)
-```
-
----
-
-## SQL Analysis
-
-```md
-![SQL](Screenshots/03_executive_KPIs_SQL.png)
-```
-
----
-
-## Dashboard
-
-```md
-![Dashboard](Screenshots/01_Dashboard.png)
-```
 
 ---
 
